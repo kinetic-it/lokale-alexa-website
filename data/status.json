@@ -2,7 +2,7 @@
   "schema_version": 1,
   "visibility": "public",
   "approved": true,
-  "as_of": "2026-11-19",
+  "as_of": "2026-12-01",
   "evidence": "Eigene Berichte und private Projektakte; keine unabhängige Live-Abnahme",
   "title": "Echo-2-Pilot · Nabu Core im begrenzten Sprachwecker-Test",
   "confirmed": [
@@ -27,7 +27,8 @@
     "Recovery, vollständiges Rohbackup und Langzeittests",
     "Zukunftskonzept „Follow-me Conversation“: Gespräch beim Raumwechsel zwischen mehreren Echos übertragen, bei eindeutiger Sprecherzuordnung automatisch, sonst mit Rückfrage; erst laufenden Satz beenden. Nicht implementiert oder getestet.",
     "Idee: Ein separater Hermes-Assistent für Verwaltungsaufgaben hilft bei der Pflege von Gerätealiasen (vorhandene Aliase lesen, Schreibweisen, Dubletten und Widersprüche erkennen, Vorschläge machen). Änderungen nur nach meiner Freigabe, keine automatische Freigabe weiterer Geräte für Sprache. Konzept, nicht umgesetzt.",
-    "Offline-Fallback mit lokaler Spracherkennung und Sprachausgabe: als Konzept beschlossen, nicht installiert. Derzeit laufen Spracherkennung und Sprachausgabe über Cloud-Dienste."
+    "Offline-Fallback mit lokaler Spracherkennung und Sprachausgabe: als Konzept beschlossen, nicht installiert. Derzeit laufen Spracherkennung und Sprachausgabe über Cloud-Dienste.",
+    "Nabu Core unabhängig von unveränderter Upstream-Satelliten-Firmware weiterentwickeln: Entwicklungsrichtung festgelegt, benötigte Schnittstellen und zuverlässiger Alltagsbetrieb noch nicht vollständig nachgewiesen."
   ],
   "milestones": [
     {
@@ -113,7 +114,8 @@
       "Recovery, full raw backup and long-term tests",
       "Future concept “Follow-me Conversation”: hand off an ongoing conversation between Echos when changing rooms, automatically when speaker identity is unambiguous, otherwise after asking; finish the current sentence first. Not implemented or tested.",
       "Idea: a separate Hermes assistant for admin tasks helps maintain device aliases (read existing aliases, spot spelling variants, duplicates and conflicts, suggest aliases). Changes only after my approval; no automatic exposure of further devices to voice. Concept, not implemented.",
-      "Offline fallback with local speech recognition and speech output: decided as a concept, not installed. Speech recognition and speech output currently run through cloud services."
+      "Offline fallback with local speech recognition and speech output: decided as a concept, not installed. Speech recognition and speech output currently run through cloud services.",
+      "Develop Nabu Core independently of unmodified upstream satellite firmware: direction decided, required interfaces and reliable everyday operation not yet fully demonstrated."
     ],
     "known_issues": [
       "Some natural timer follow-up and extension phrases are not matched to Home Assistant local intents; one phrase accidentally included an extra word in the timer name. Timer status queries and extension are not claimed to work.",
@@ -152,7 +154,9 @@
       "Upstream news: hassmic published a beta port for the Echo Dot 5 (cannoli) on 16 November. Not tested by us; see the device overview for sources and installation limits.",
       "14 November update: an alarm rang at its scheduled time during the limited Echo 2 pilot; it was subsequently stopped manually. Voice control and long-term operation remain unverified.",
       "Nabu Core was tested in the lab as a future successor: multiple alarms were tested in an isolated Home Assistant environment with a simulated speaker. Hardware testing and production migration remain outstanding.",
-      "Nabu Core: a voice alarm and audible output were tested on the Echo 2 in a limited pilot. One voice stop succeeded; recognition while ringing and reliability remain open."
+      "Nabu Core: a voice alarm and audible output were tested on the Echo 2 in a limited pilot. One voice stop succeeded; recognition while ringing and reliability remain open.",
+      "Development decision of 19 November: Nabu Core and its Home Assistant integration will be developed independently of the satellite firmware. Echo devices should use unmodified published firmware releases to preserve regular upstream updates. Missing capabilities need investigation first; this decision did not install new firmware or additional hardware.",
+      "External device research: the known unlock route for the first-generation Echo Show 8 is no longer confirmed on Fire OS 6575.1 (builds 8848 and 8851). Check the exact firmware before buying. No in-house device test; sources on the devices page."
     ],
     "last_test": "According to the supplied test report, an alarm was created by voice and rang audibly on the Echo 2; in one further test it was also stopped by voice. The wake word did not respond reliably during ringing. This does not demonstrate continuous operation or consistently reliable voice cancellation."
   },
@@ -224,6 +228,14 @@
     {
       "date": "2026-11-19",
       "text": "Nabu Core: Sprachwecker und hörbare Ausgabe am Echo 2 im begrenzten Pilot getestet. Ein Sprachstopp gelang einmal; die Erkennung während des Klingelns und die Zuverlässigkeit bleiben offen."
+    },
+    {
+      "date": "2026-11-19",
+      "text": "Entwicklungsentscheidung vom 19.11.: Nabu Core und die Home-Assistant-Anbindung werden unabhängig von der Satelliten-Firmware weiterentwickelt. Auf Echo-Geräten sollen unveränderte veröffentlichte Firmware-Versionen verwendet werden, damit reguläre Upstream-Updates möglich bleiben. Fehlende Funktionen sind zunächst zu prüfen; keine neue Firmware oder zusätzliche Hardware wurde dadurch installiert."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Externe Geräterecherche: Beim Echo Show 8 der 1. Generation ist der bekannte Unlock-Pfad ab Fire OS 6575.1 (Builds 8848 und 8851) nicht mehr bestätigt. Vor einem Kauf die genaue Firmware prüfen. Kein eigener Gerätetest; Quellen auf der Geräteseite."
     }
   ],
   "last_test": {
