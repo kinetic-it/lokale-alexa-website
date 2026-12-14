@@ -9,11 +9,11 @@
       "state": "open",
       "de": {
         "title": "Echo Dot 5: hassmic-Port veröffentlicht",
-        "text": "Seit dem 16.11.2026 unterstützt hassmic den Echo Dot 5 (2022, C2N6L4, cannoli) als Beta-Sprachsatellit. Laut Fremdprojekt sind Root, Unlock, TWRP und Sprachsatellitenfunktionen auf Hardware erprobt. Drei USB-Testpunkte müssen verlötet werden; die Einrichtung bleibt manuell. Bluetooth-Audio und geführte Einrichtung sind noch offen. Kein eigener Test oder Kaufentscheid. Originalquellen stehen in der Geräteübersicht."
+        "text": "Seit dem 16.11.2026 unterstützt hassmic den Echo Dot 5 (2022, C2N6L4, cannoli) als Beta-Sprachsatellit. Laut Fremdprojekt sind Root, Unlock, TWRP und Sprachsatellitenfunktionen auf Hardware erprobt. Drei USB-Testpunkte müssen verlötet werden; die Einrichtung bleibt manuell. Laut hassmic funktioniert Bluetooth-Audio vom Smartphone auf dem Echo Dot 5 seit der Veröffentlichung vom 08.12.2026; von uns wurde das nicht getestet. Eine geführte Einrichtung bleibt offen. Kein eigener Test oder Kaufentscheid. Originalquellen stehen in der Geräteübersicht."
       },
       "en": {
         "title": "Echo Dot 5: hassmic port published",
-        "text": "Since 16 November 2026, hassmic supports the Echo Dot 5 (2022, C2N6L4, cannoli) as a beta voice satellite. Upstream reports hardware tests of root, unlock, TWRP and voice satellite features. Three USB test pads require soldering; setup remains manual. Bluetooth audio and guided setup are still open. No testing or purchase decision of our own. Original sources are in the device overview."
+        "text": "Since 16 November 2026, hassmic supports the Echo Dot 5 (2022, C2N6L4, cannoli) as a beta voice satellite. Upstream reports hardware tests of root, unlock, TWRP and voice satellite features. Three USB test pads require soldering; setup remains manual. According to hassmic, Bluetooth audio from a phone works on the Echo Dot 5 as of the 8 December 2026 release; we have not tested it. Guided setup remains open. No testing or purchase decision of our own. Original sources are in the device overview."
       }
     },
     {
