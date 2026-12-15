@@ -2,7 +2,7 @@
   "schema_version": 1,
   "visibility": "public",
   "approved": true,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-15",
   "evidence": "Eigene Berichte und private Projektakte; keine unabhängige Live-Abnahme",
   "title": "Echo-2-Pilot · Nabu Core im begrenzten Sprachwecker-Test",
   "confirmed": [
@@ -22,7 +22,7 @@
     "Komplexe Wissensfragen, Folgekontext und technische Ende-zu-Ende-Messungen",
     "Timer-Restzeit abfragen, Timer verlängern/verkürzen, mehrere benannte Timer im Alltag zuverlässig verwalten; Wecker per Sprache stoppen, mehrere Wecker im Alltag, Wecker nach Neustart oder bei Internetausfall; Erinnerungen und Listen sind nicht abgenommen",
     "Musik (Spotify, YouTube Music), Multiroom, vollständige Offline-Sprachsteuerung und Alltagstauglichkeit sind nicht abgenommen",
-    "Offen: Ob wir bei der aktuellen Firmware bleiben oder zu TECHO5, EchoLocal oder LibreEcho wechseln, ist nicht entschieden. Die Projekte werden neu untersucht; Angaben der Projekte sind keine eigenen Tests.",
+    "TECHO5 ist der bevorzugte Prüfkandidat für einen möglichen Firmwarewechsel. Bis zu erfolgreicher Prüfung und Abnahme bleibt hassmic bestehen; Kompatibilität, Audioqualität und Wiederherstellung sind noch offen. Ein Wechsel wurde nicht durchgeführt.",
     "Mehrbenutzerrechte, Gastmodus und sensible Antworten",
     "Recovery, vollständiges Rohbackup und Langzeittests",
     "Zukunftskonzept „Follow-me Conversation“: Gespräch beim Raumwechsel zwischen mehreren Echos übertragen, bei eindeutiger Sprecherzuordnung automatisch, sonst mit Rückfrage; erst laufenden Satz beenden. Nicht implementiert oder getestet.",
@@ -109,7 +109,7 @@
       "Complex knowledge queries, conversational follow-up and technical end-to-end measurements",
       "Timer remaining-time queries, reliable extensions/shortenings and multiple named timers; stopping alarms by voice, multiple alarms in everyday use, alarms after a restart or internet outage; reminders and lists are not yet accepted",
       "Music (Spotify, YouTube Music), multiroom, fully offline voice control and everyday readiness are not yet accepted",
-      "Open: whether we stay with the current firmware or move to TECHO5, EchoLocal or LibreEcho is undecided. The projects are being reassessed; project statements are not our own tests.",
+      "TECHO5 is the preferred candidate for evaluating a possible firmware change. hassmic remains in place until successful evaluation and acceptance; compatibility, audio quality and recovery are still open. No switch has been performed.",
       "Multi-user permissions, guest mode and sensitive answers",
       "Recovery, full raw backup and long-term tests",
       "Future concept “Follow-me Conversation”: hand off an ongoing conversation between Echos when changing rooms, automatically when speaker identity is unambiguous, otherwise after asking; finish the current sentence first. Not implemented or tested.",
@@ -156,7 +156,8 @@
       "Nabu Core was tested in the lab as a future successor: multiple alarms were tested in an isolated Home Assistant environment with a simulated speaker. Hardware testing and production migration remain outstanding.",
       "Nabu Core: a voice alarm and audible output were tested on the Echo 2 in a limited pilot. One voice stop succeeded; recognition while ringing and reliability remain open.",
       "Development decision of 19 November: Nabu Core and its Home Assistant integration will be developed independently of the satellite firmware. Echo devices should use unmodified published firmware releases to preserve regular upstream updates. Missing capabilities need investigation first; this decision did not install new firmware or additional hardware.",
-      "External device research: the known unlock route for the first-generation Echo Show 8 is no longer confirmed on Fire OS 6575.1 (builds 8848 and 8851). Check the exact firmware before buying. No in-house device test; sources on the devices page."
+      "External device research: the known unlock route for the first-generation Echo Show 8 is no longer confirmed on Fire OS 6575.1 (builds 8848 and 8851). Check the exact firmware before buying. No in-house device test; sources on the devices page.",
+      "A new master plan prioritises evaluating TECHO5 and using existing solutions before building new ones. The current firmware remains until successful evaluation and acceptance; no switch has taken place."
     ],
     "last_test": "According to the supplied test report, an alarm was created by voice and rang audibly on the Echo 2; in one further test it was also stopped by voice. The wake word did not respond reliably during ringing. This does not demonstrate continuous operation or consistently reliable voice cancellation."
   },
@@ -236,6 +237,10 @@
     {
       "date": "2026-12-01",
       "text": "Externe Geräterecherche: Beim Echo Show 8 der 1. Generation ist der bekannte Unlock-Pfad ab Fire OS 6575.1 (Builds 8848 und 8851) nicht mehr bestätigt. Vor einem Kauf die genaue Firmware prüfen. Kein eigener Gerätetest; Quellen auf der Geräteseite."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Ein neuer Masterplan priorisiert TECHO5 als Prüfkandidaten und vorhandene Lösungen vor Eigenbau. Der bisherige Firmwarestand bleibt bis zur erfolgreichen Prüfung und Abnahme bestehen; ein Wechsel ist nicht erfolgt."
     }
   ],
   "last_test": {
